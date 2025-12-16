@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Paula Andrea Robleza | Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER + NAV -->
+<header>
+  <nav>
+    <h2>My Projects</h2>
+    <div class="hamburger">&#9776;</div>
+    <ul>
+      <li><a href="index.html">About</a></li>
+      <li><a class="active" href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- PROJECTS SECTION -->
+<main>
+  <section class="projects-section" id="projects">
+    <div class="projects-container">
+
+      <h3>My Works</h3>
+
+      <div class="project-grid">
+
+        <!-- PROJECT 1 -->
+        <article class="project-card"
+          data-title="Basketball Exhibition Poster"
+          data-desc="A poster designed for a local basketball exhibition, focusing on bold typography, strong color contrast, and dynamic visual composition.">
+          <img src="proj1.png" alt="Basketball Exhibition Poster">
+          <p>Basketball Exhibition Poster</p>
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="project-card"
+          data-title="Creative Product Photography"
+          data-desc="A creative photography project highlighting product textures and colors through controlled lighting and composition to enhance visual appeal.">
+          <img src="proj2.jpg" alt="Creative Product Photography">
+          <p>Creative Product Photography</p>
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="project-card"
+          data-title="HTML Linear Gradient"
+          data-desc="A demonstration of CSS linear gradients used to create smooth color transitions for backgrounds and UI elements without relying on images.">
+          <img src="HTML.png" alt="HTML Linear Gradient">
+          <p>HTML Linear Gradient</p>
+        </article>
+
+        <!-- PROJECT 4 -->
+        <article class="project-card"
+          data-title="Personal Portfolio Website"
+          data-desc="A personal portfolio website designed to showcase design works, photography projects, and web development projects. Focuses on clean layout, responsive design, and user-friendly navigation.">
+          <img src="portfolio.jpg" alt="Event Scheduler System">
+          <p>Event Scheduler System</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- MODAL -->
+<div id="projectModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Paula Andrea Robleza. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
